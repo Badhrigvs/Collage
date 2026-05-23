@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_2051724_necn_app.admin" name="x_2051724_necn_app.admin">74a2001183cd0f50c0c9b2b6feaad310</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-23 03:39:01</sys_created_on>
+        <sys_id>74a2001183cd0f50c0c9b2b6feaad317</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>74a2001183cd0f50c0c9b2b6feaad310</sys_name>
+        <sys_package display_value="NECN App" source="x_2051724_necn_app">34a2ccdd838d0f50c0c9b2b6feaad3ca</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NECN App">34a2ccdd838d0f50c0c9b2b6feaad3ca</sys_scope>
+        <sys_update_name>sys_embedded_help_role_74a2001183cd0f50c0c9b2b6feaad317</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-23 03:39:01</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
